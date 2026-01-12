@@ -1,0 +1,472 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.navbar {
+}
+.container {
+max-width: 1400px;
+
+}
+.wrapper {
+}
+.wrapper-hero {
+    display: flex;
+    align-items: center;
+text-decoration: none;
+padding: 20px;
+}
+
+.dumaloq {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.q{
+    display: flex;
+    gap: 15px;
+}
+.h{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.w{
+    align-items: center;
+    justify-content: center;
+}
+a{
+    text-decoration: none;
+}
+
+.btn{
+    width: 145px;
+height: 46px;
+border-radius: 50px;
+border: none;
+}
+.btn:hover{
+    background-color: #165DF5;
+    color: white;
+}
+
+
+.e{
+      display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.kichik{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+padding: 20px;
+}
+
+.ok:hover{
+    background-color: #165DF5;
+    color: white;
+}
+.ok{
+       width: 145px;
+height: 46px;
+border-radius: 50px;
+border: none;
+display: block;
+margin: 0 auto;
+}
+.r{
+    text-align: center;
+    padding: 10px;
+    font-size: 50px;
+}
+.t{
+    padding: 10px;
+    font-size: 15px;
+    text-align: center;
+}
+.otam{
+      display: flex;
+    align-items: center;
+    justify-content: center;
+padding: 20px;
+background-image: url(./img/oyna.png);
+width: 1200px;
+height: 530px;
+border-radius: 12px;
+color: white;
+
+}
+.assalom{
+    text-align: center;
+}
+
+.nel{
+    text-align: center;
+    font-size: 20px;
+}
+.dd{
+    text-align: center;
+    font-size: 40px;
+    padding-top: 20px;
+}
+
+.hh{
+    font-size: 20px;
+    padding-top: 15px;
+}
+.uu {
+    
+
+}
+.ii {
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.oo {
+    display: flex;
+    padding-top: 60px;
+}
+.tubak {
+   gap: 20px;
+
+}
+.orqa {
+display: flex;
+align-items: center;
+justify-content: center;
+width: 64px;
+height: 64px;
+background-color: #30BA0E66;
+border-radius: 5px;
+}
+.orqam{
+    display: flex;
+align-items: center;
+justify-content: center;
+width: 64px;
+height: 64px;
+background-color: #165DF566;
+border-radius: 5px;
+}
+
+.orqaa{
+    display: flex;
+align-items: center;
+justify-content: center;
+width: 64px;
+height: 64px;
+background-color: #8D0EBA66;
+border-radius: 5px;
+}
+.pp{
+ padding-top: 140px;
+}
+
+
+.jj {
+display: flex;
+background-color: #165DF51A;
+width: 1440px;
+height: 435px;
+margin-top: 120px;
+
+}
+.kk {
+align-items: center;
+justify-content: center;
+padding-top: 70px;
+}
+.ll {
+    text-align: center;
+    font-size: 50px;
+}
+.zz {
+    font-size: 20px;
+    padding-top: 35px;
+}
+.xx {
+    width: 150px;
+height: 33px;
+border-radius: 50px;
+display: block;
+margin: 0 auto;
+border-width: 0.5px;
+border: none;
+}
+.xx:hover{
+    background-color: #165DF5;
+    color: white;
+}
+.ddd{
+    padding-top: 30px;
+}
+
+ .fff {
+    display: flex;
+}
+.ggg {
+    align-items: center;
+    justify-content: center;
+}
+.t {
+}
+.hhh {
+    text-align: center;
+    font-size: 30px;
+    padding-top: 20px;
+}
+.jjj {
+    font-size: 20px;
+    padding-top: 20px;
+}
+
+
+.body {
+}
+.body-tegi {
+    display: flex;
+}
+.tegi {
+    width: 666px;
+height: 697px;
+border-top-left-radius: 8px;
+border-bottom-left-radius: 8px;
+margin-top: 25px;
+}
+.this {
+    width: 565px;
+height: 650px;
+align-items: center;
+justify-content: center;
+padding-top: 20px;
+}
+
+.mmmmmm{
+    margin-top: 10px;
+}
+
+.qqq {
+}
+.llll{
+    margin-top: 30px;
+}
+.mmmmm{
+    margin-top: 10px;
+}
+.aaaaa{
+    margin-top: 10px;
+}
+.uuu {
+}
+.aaaa {
+}
+.kkkk {
+    margin-top: 10px;
+}
+.jjjj {
+}
+.mmmm {
+}
+.turum{
+    margin-top: 30px;
+}
+.ggg{
+    margin-top: 90px;
+}
+.nnn{
+    margin-top: 30px;
+}
+.el{
+    padding-top: 139px;
+    padding: 33px;
+}
+
+.umar {
+   margin-top: 20px;
+  text-align: center;
+}
+
+.nurbek{
+    background-color: #C4C4C41A;
+    width: 1400px;
+height: 835px;
+margin-top: 120px;
+
+
+}
+.cl {
+    text-align: center;
+}
+.ass {
+    align-items: center;
+    justify-items: center;
+    margin-top: 20px;
+}
+.sas{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.button{
+ text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+
+.ajr{
+    display: flex;
+    margin-top: 30px;
+}
+
+
+
+.bbbbb{
+    color: #165DF5;
+}
+
+.akbar{
+    margin-top: 15px;
+}
+.nok{
+    margin-top: 11px;
+}
+
+.ut {
+    width: 143px;
+height: 50px;
+border-radius: 12px;
+border-width: 0.5px;
+border: none;
+background-color: #2360e42e;
+
+}
+.utt {
+    width: 158px;
+height: 50px;
+border-radius: 12px;
+border-width: 0.5px;
+border: none;
+background-color: #446dc52e;
+}
+.on {
+    width: 255px;
+height: 50px;
+border-radius: 12px;
+border-width: 0.5px;
+    border: none;
+    background-color: #3164d12e;
+}
+.pazar {
+    width: 81px;
+height: 50px;
+border-radius: 12px;
+border-width: 0.5px;
+    border: none;
+    background-color: #2d64dc2e;
+}
+.azar {
+    width: 187px;
+height: 50px;
+border-radius: 12px;
+border-width: 0.5px;
+    border: none;
+    background-color: #235dd82e;
+}
+.olll{
+    width: 282.388916015625px;
+height: 419px;
+
+}
+.joo{
+    width: 282.388916015625px;
+height: 419px;
+}
+.hoy{
+    width: 282.388916015625px;
+height: 419px;
+
+}
+
+
+.loloo{
+
+}
+
+.lolo{
+    width: 248px;
+height: 146px;
+
+}
+
+.ollllll{
+    width: 282.388916015625px;
+height: 419px;
+background-color: #FFFFFF;
+border-radius: 9px;
+}
+
+.lok{
+margin-left: 120px;
+}
+
+
+
+      .boom {
+text-align: center;
+margin-top: 100px;
+}
+.rum {
+text-align: center;
+margin-top: 30px;
+}
+
+.koss{
+    margin-top: 25px;
+}
+
+.nmmm{
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+
+.full {
+display: flex;
+align-items: center;
+justify-content: center;
+width: 1440px;
+height: 70px;
+background-color: #165DF5;
+color: white;
+margin-top: 120px;
+}
+.duruk {
+text-decoration: none;
+
+}
+a{
+    color: white;
+}
+
+.moss {
+
+}
+.ulll{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
